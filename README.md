@@ -1,16 +1,21 @@
-## Hi there 👋
+Hola, soy Felipe 👋
 
-<!--
-**FelipeFonsecaHurtado/FelipeFonsecaHurtado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construyo automatizaciones, agentes de voz con IA e integraciones para atención al cliente y ventas: flujos en n8n, conectores MCP, CRM y telefonía.
 
-Here are some ideas to get you started:
+Portafolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Prototipos basados en implementaciones reales en producción, con datos ficticios y un instructivo para adaptarlos.
+
+Proyecto	Qué resuelve
+Voice callback scheduler	Convierte "llámame mañana por la tarde" en una fecha exacta en la zona horaria del contacto y programa la rellamada del agente de voz.
+
+Todos los proyectos: ai_automation_portfolio
+
+Con qué trabajo
+
+n8n · TypeScript · Python · MCP · Agentes de voz · Webhooks y APIs REST · CRM · FreePBX / Asterisk
+
+Contacto
+
+www.linkedin.com/in/felipe-fonseca-hurtado-380122307
+felifonseca72@gmail.com
