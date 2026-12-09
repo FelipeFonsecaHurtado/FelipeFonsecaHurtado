@@ -2,7 +2,8 @@
 
 <h1>👋 ¡Hola! Soy Felipe Fonseca</h1>
 
-🏢 **CTO y Socio Fundador de [The AI Team S.A.S.](https://callcentercolombia.com)** · Distribuimos y adaptamos [GlorIA](https://app.gloriagent.ai), plataforma de agentes de IA para voz y chat, con integraciones, conectores MCP y flujos a medida
+<h3>CTO & Socio Fundador · Automatización, Agentes de IA y Telefonía</h3>
+
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -48,10 +49,15 @@
 
 ## 📂 Portafolio
 
-Prototipos basados en implementaciones reales en producción. Los nombres, datos y configuraciones son ficticios.
+Prototipos basados en implementaciones reales en producción. Los nombres, datos y configuraciones son ficticios: agentes de voz, conectores MCP, automatizaciones y guías, en español e inglés.
 
-| # | Proyecto | Qué resuelve |
-|:-:|---|---|
+<div align="center">
+
+[**Ver todos los proyectos →**](https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio#proyectos)
+
+</div>
+
+---|---|
 | 01 | [**Agendador de callbacks por voz**](https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio/tree/main/projects/01-voice-callback-scheduler) | Convierte "llámame mañana en la tarde" en una hora válida de llamada. Flujo n8n + 30 pruebas. |
 | 02 | [**Guía de conectores MCP para CRM**](https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio/tree/main/projects/02-mcp-connectors-guide) | Paso a paso (ES/EN) para crear un servidor MCP, con ejemplos de FreePBX, Bitrix24 y Freshsales. |
 
@@ -61,15 +67,8 @@ Prototipos basados en implementaciones reales en producción. Los nombres, datos
 
 ## 🎓 Formación y certificaciones
 
-- 🎓 **Tecnólogo en Automatización y Robótica Industrial**, Universidad ECCI (2026)
-- 🎓 **Ingeniería Mecatrónica**, Universidad ECCI (en curso)
-- 🤖 **Artificial Intelligence**, Universidad ECCI y South China Agricultural University (2026)
-- 🚁 **Agricultural UAV Technology and Applications**, Universidad ECCI y South China Agricultural University (2026)
-- 📊 **Dapta Foundations**, Dapta (2025)
-- 🎧 **Gestión Exitosa del Cliente y del Negocio (normas COPC)**, Kenwin, COPC Implementation Partner (2024)
-- ☎️ **Asterisk Certified Essentials**, Sangoma (2021)
-- 💻 **Introducción a la programación con PHP y MySQL (50 h)**, INTECAP (2021)
-- 🌎 **Español nativo · Inglés avanzado**
+- 📜 Asterisk Certified Essentials
+- 🌎 Español nativo · Inglés
 
 ---
 
