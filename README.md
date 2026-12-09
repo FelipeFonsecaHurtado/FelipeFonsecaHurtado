@@ -62,8 +62,15 @@ Prototipos basados en implementaciones reales en producción. Los nombres, datos
 
 ## 🎓 Formación y certificaciones
 
-- 📜 Asterisk Certified Essentials
-- 🌎 Español nativo · Inglés
+- 🎓 **Tecnólogo en Automatización y Robótica Industrial**, Universidad ECCI (2026)
+- 🎓 **Ingeniería Mecatrónica**, Universidad ECCI (en curso)
+- 🤖 **Artificial Intelligence**, Universidad ECCI y South China Agricultural University (2026)
+- 🚁 **Agricultural UAV Technology and Applications**, Universidad ECCI y South China Agricultural University (2026)
+- 📊 **Dapta Foundations**, Dapta (2025)
+- 🎧 **Gestión Exitosa del Cliente y del Negocio (normas COPC)**, Kenwin, COPC Implementation Partner (2024)
+- ☎️ **Asterisk Certified Essentials**, Sangoma (2021)
+- 💻 **Introducción a la programación con PHP y MySQL (50 h)**, INTECAP (2021)
+- 🌎 **Español nativo · Inglés avanzado**
 
 ---
 
