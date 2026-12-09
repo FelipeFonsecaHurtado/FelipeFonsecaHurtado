@@ -1,33 +1,73 @@
-PERFIL README v3
- · MD
-<div align="center"> <h1>👋 ¡Hola! Soy Felipe Fonseca</h1> <h3>CTO & Socio Fundador · Automatización, Agentes de IA y Telefonía</h3> <p> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" alt="MCP"/> <img src="https://img.shields.io/badge/Asterisk%20%2F%20FreePBX-F37421?style=for-the-badge" alt="Asterisk / FreePBX"/> </p> <p><i>Construyo sistemas que automatizan procesos de atención al cliente, conectan CRMs y ponen agentes de IA a trabajar en producción.</i></p> <p> <a href="https://www.linkedin.com/in/felipe-fonseca-hurtado-380122307"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:felifonseca72@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio"><img src="https://img.shields.io/badge/Portafolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio"/></a> </p> </div>
-🚀 Mi trabajo en números
 <div align="center">
-👥 Equipo	📈 Conversión	⏱️ Tiempo de respuesta
-60 → 20 personas con la misma operación	4% → 15%	50 h → menos de 8 h
+
+<h1>👋 ¡Hola! Soy Felipe Fonseca</h1>
+
+<h3>CTO & Socio Fundador · Automatización, Agentes de IA y Telefonía</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" alt="MCP"/>
+  <img src="https://img.shields.io/badge/Asterisk%20%2F%20FreePBX-F37421?style=for-the-badge" alt="Asterisk / FreePBX"/>
+</p>
+
+<p><i>Construyo sistemas que automatizan procesos de atención al cliente, conectan CRMs y ponen agentes de IA a trabajar en producción.</i></p>
+
+<p>
+  <a href="https://www.linkedin.com/in/felipe-fonseca-hurtado-380122307"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:felifonseca72@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio"><img src="https://img.shields.io/badge/Portafolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio"/></a>
+</p>
+
 </div>
 
-Resultados de operaciones reales que lidero. En este perfil solo publico prototipos con datos ficticios.
+---
 
-🧰 Qué construyo
-🤖 Agentes de IA de voz y chat que agendan, califican y hacen seguimiento.
-🔌 Conectores MCP para que Claude y otros agentes operen CRMs y centrales telefónicas.
-⚙️ Flujos de automatización (n8n y código) con manejo de zonas horarias, reintentos y auditoría.
-☎️ Telefonía con Asterisk y FreePBX integrada a CRM.
-📂 Portafolio
+## 🚀 Mi trabajo en números
+
+<div align="center">
+
+| 👥 Equipo | 📈 Conversión | ⏱️ Tiempo de respuesta |
+|:---:|:---:|:---:|
+| **60 → 20** personas con la misma operación | **4% → 15%** | **50 h → menos de 8 h** |
+
+</div>
+
+> Resultados de operaciones reales que lidero. En este perfil solo publico prototipos con datos ficticios.
+
+---
+
+## 🧰 Qué construyo
+
+- 🤖 **Agentes de IA de voz y chat** que agendan, califican y hacen seguimiento.
+- 🔌 **Conectores MCP** para que Claude y otros agentes operen CRMs y centrales telefónicas.
+- ⚙️ **Flujos de automatización** (n8n y código) con manejo de zonas horarias, reintentos y auditoría.
+- ☎️ **Telefonía** con Asterisk y FreePBX integrada a CRM.
+
+---
+
+## 📂 Portafolio
 
 Prototipos basados en implementaciones reales en producción. Los nombres, datos y configuraciones son ficticios: agentes de voz, conectores MCP, automatizaciones y guías, en español e inglés.
 
 <div align="center">
 
-Ver todos los proyectos →
+[**Ver todos los proyectos →**](https://github.com/FelipeFonsecaHurtado/ai_automation_portfolio#proyectos)
 
 </div>
-🎓 Formación y certificaciones
-📜 Asterisk Certified Essentials
-🌎 Español nativo · Inglés
+
+---
+
+## 🎓 Formación y certificaciones
+
+- 📜 Asterisk Certified Essentials
+- 🌎 Español nativo · Inglés
+
+---
+
 <div align="center">
 
-💬 ¿Quieres automatizar algo en tu operación? Escríbeme.
+💬 ¿Quieres automatizar algo en tu operación? **Escríbeme.**
 
 </div>
