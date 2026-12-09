@@ -2,7 +2,7 @@
 
 <h1>👋 ¡Hola! Soy Felipe Fonseca</h1>
 
-<h3>CTO & Socio Fundador · Automatización, Agentes de IA y Telefonía</h3>
+🏢 **CTO y Socio Fundador de [The AI Team S.A.S.](https://callcentercolombia.com)** · Creador de [GlorIA](https://app.gloriagent.ai), plataforma de agentes de IA para voz y chat
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
