@@ -2,8 +2,7 @@
 
 <h1>👋 ¡Hola! Soy Felipe Fonseca</h1>
 
-<h3>CTO & Socio Fundador · Automatización, Agentes de IA y Telefonía</h3>
-
+🏢 **CTO y Socio Fundador de [The AI Team S.A.S.](https://callcentercolombia.com)** · Distribuimos y adaptamos [GlorIA](https://app.gloriagent.ai), plataforma de agentes de IA para voz y chat, con integraciones, conectores MCP y flujos a medida
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -61,8 +60,15 @@ Prototipos basados en implementaciones reales en producción. Los nombres, datos
 
 ## 🎓 Formación y certificaciones
 
-- 📜 Asterisk Certified Essentials
-- 🌎 Español nativo · Inglés
+- 🎓 **Tecnólogo en Automatización y Robótica Industrial**, Universidad ECCI (2026)
+- 🎓 **Ingeniería Mecatrónica**, Universidad ECCI (en curso)
+- 🤖 **Artificial Intelligence**, Universidad ECCI y South China Agricultural University (2026)
+- 🚁 **Agricultural UAV Technology and Applications**, Universidad ECCI y South China Agricultural University (2026)
+- 📊 **Dapta Foundations**, Dapta (2025)
+- 🎧 **Gestión Exitosa del Cliente y del Negocio (normas COPC)**, Kenwin, COPC Implementation Partner (2024)
+- ☎️ **Asterisk Certified Essentials**, Sangoma (2021)
+- 💻 **Introducción a la programación con PHP y MySQL (50 h)**, INTECAP (2021)
+- 🌎 **Español nativo · Inglés avanzado**
 
 ---
 
